@@ -1,6 +1,6 @@
 # Third-party materials
 
-Original code is MIT (see `LICENSE`). That license does not relicense research data.
+Original code is MITNC-1.0 (see `LICENSE`). That license does not relicense research data.
 
 FlyWire / FAFB female brain: Dorkenwald et al., *Nature* 634:124-138 (2024). DOI 10.1038/s41586-024-07558-y. 139,255 neurons.
 
